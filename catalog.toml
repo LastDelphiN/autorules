@@ -128,4 +128,5 @@ geoip = [
 [profiles]
 ids = [
   "freedom",
+  "freedom-no-ru-no-ads",
 ]
