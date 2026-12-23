@@ -1,6 +1,6 @@
 schema_version = 1
 id = "freedom"
-description = "Direct everything except listed geosite/geoip categorys"
+description = "Direct everything except listed geosite/geoip categories (no ads and telemetry)"
 default = "direct"
 
 [[rules]]
@@ -54,12 +54,17 @@ geosite = [
   "youjizz",
   "youporn",
   "youtube",
-  "zoom"
+  "zoom",
 ]
 
 [[rules]]
 action = "proxy"
-geoip = ["facebook", "telegram", "tor", "twitter"]
+geoip = [
+  "facebook",
+  "telegram",
+  "tor",
+  "twitter",
+]
 
 [[rules]]
 action = "proxy"
