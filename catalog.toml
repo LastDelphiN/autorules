@@ -69,6 +69,7 @@ geosite = [
   "overclockers-ru",
   "ozon",
   "pornhub",
+  "private",
   "protonmail",
   "reddit",
   "redtube",
@@ -116,6 +117,7 @@ geosite = [
 
 geoip = [
   "facebook",
+  "private",
   "ru",
   "telegram",
   "tor",
