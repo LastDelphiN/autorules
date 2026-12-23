@@ -1,0 +1,72 @@
+schema_version = 1
+
+[upstream]
+repository = "runetfreedom/russia-v2ray-rules-dat"
+ref = "release"
+geosite_asset = "geosite.dat"
+geoip_asset = "geoip.dat"
+
+[categories]
+geosite = [
+  "4pda",
+  "amd",
+  "category-ads",
+  "category-ads-all",
+  "category-ads-and-telemetry",
+  "category-anticensorship",
+  "category-communication",
+  "category-dev",
+  "category-media-ru-blocked",
+  "category-porn",
+  "category-telemetry",
+  "cisco",
+  "discord",
+  "gigabyte",
+  "github",
+  "gitlab",
+  "gree",
+  "instagram",
+  "habr",
+  "lastfm",
+  "matrix",
+  "metabrainz",
+  "nvidia",
+  "pornhub",
+  "protonmail",
+  "redtube",
+  "rutracker",
+  "shorturl",
+  "signal",
+  "sourceforge",
+  "steamunlocked",
+  "streamable",
+  "telegram",
+  "theporndude",
+  "tiktok",
+  "tinyurl",
+  "tor",
+  "torproject",
+  "tube8",
+  "twitch",
+  "twitter",
+  "v2ray",
+  "whatsapp",
+  "xhamster",
+  "xvideos",
+  "youjizz",
+  "youporn",
+  "youtube",
+  "zoom",
+]
+
+geoip = [
+  "facebook",
+  "telegram",
+  "tor",
+  "twitter",
+]
+
+[profiles]
+ids = [
+  "freedom",
+]
