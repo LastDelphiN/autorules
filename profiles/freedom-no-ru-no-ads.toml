@@ -18,7 +18,6 @@ geosite = [
   "category-ads-all",
   "category-ads-and-telemetry",
   "category-telemetry",
-  "win-spy",
 ]
 
 [[rules]]
