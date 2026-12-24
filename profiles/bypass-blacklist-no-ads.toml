@@ -1,11 +1,16 @@
 schema_version = 1
-id = "freedom"
+id = "bypass-blacklist-no-ads"
 description = "Direct everything except listed geosite/geoip categories (no ads and telemetry)"
 default = "direct"
 
 [[rules]]
 action = "reject"
-geosite = ["category-ads", "category-ads-all", "category-ads-and-telemetry", "category-telemetry"]
+geosite = [
+  "category-ads",
+  "category-ads-all",
+  "category-ads-and-telemetry",
+  "category-telemetry",
+]
 
 [[rules]]
 action = "proxy"
