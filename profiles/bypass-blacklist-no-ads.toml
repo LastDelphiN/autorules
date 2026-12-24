@@ -1,6 +1,6 @@
 schema_version = 1
 id = "bypass-blacklist-no-ads"
-description = "Direct everything except listed geosite/geoip categories (no ads and telemetry)"
+description = "Direct everything except listed geosite/geoip categories (no ads and telemetry)."
 default = "direct"
 
 [[rules]]
@@ -79,5 +79,5 @@ domains = [
   "domain:nomi.ai",
   "domain:saveeditonline.com",
   "domain:unknowncheats.me",
-  "domain:virtualgf.chat"
+  "domain:virtualgf.chat",
 ]
