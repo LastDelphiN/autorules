@@ -1,0 +1,82 @@
+schema_version = 1
+id = "freedom-no-ru"
+description = "Proxy everything except Russian resources."
+default = "proxy"
+
+[[rules]]
+action = "direct"
+geosite = ["private"]
+
+[[rules]]
+action = "direct"
+geoip = ["private"]
+
+[[rules]]
+action = "direct"
+geosite = [
+  "2gis",
+  "autoru",
+  "avito",
+  "category-ai-ru",
+  "category-bank-ru",
+  "category-ecommerce-ru",
+  "category-education-ru",
+  "category-entertainment-ru",
+  "category-forums-ru",
+  "category-gov-ru",
+  "category-ip-geo-detect",
+  "category-media-ru",
+  "category-medicine-ru",
+  "category-retail-ru",
+  "category-ru",
+  "category-tech-media-ru",
+  "category-travel-ru",
+  "cian",
+  "escapefromtarkov",
+  "genotek-ru",
+  "ideco-ru",
+  "kaspersky",
+  "kinopoisk",
+  "magnit",
+  "mailru-group",
+  "mailru",
+  "megafon",
+  "mts-ru",
+  "mvideo",
+  "myoffice-ru",
+  "nic-ru",
+  "okko",
+  "overclockers-ru",
+  "ozon",
+  "regru",
+  "rostelecom",
+  "ru-available-only-inside",
+  "rutube",
+  "sber",
+  "sberbank",
+  "steam",
+  "t2-ru",
+  "tbank-ru",
+  "timeweb",
+  "tld-ru",
+  "vk",
+  "wildberries",
+  "wink",
+  "x5",
+  "yandex",
+]
+
+[[rules]]
+action = "direct"
+geoip = [
+  "ru",
+  "yandex",
+]
+
+[[rules]]
+action = "direct"
+domains = [
+  "domain:ru",
+  "domain:su",
+  "domain:xn--p1ai",
+]
