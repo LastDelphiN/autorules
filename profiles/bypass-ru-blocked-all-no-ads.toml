@@ -1,5 +1,5 @@
 schema_version = 1
-id = "bypass-ru-blocked"
+id = "bypass-ru-blocked-all-no-ads"
 description = "Direct everything except blocked in Russia sites (extended), reject advertising and telemetry domains."
 default = "direct"
 
