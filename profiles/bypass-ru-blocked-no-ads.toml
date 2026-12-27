@@ -1,0 +1,19 @@
+schema_version = 1
+id = "bypass-ru-blocked"
+description = "Direct everything except blocked in Russia sites, reject advertising and telemetry domains."
+default = "direct"
+
+[[rules]]
+action = "reject"
+geosite = [
+  "category-ads",
+  "category-ads-all",
+  "category-ads-and-telemetry",
+  "category-telemetry",
+]
+
+[[rules]]
+action = "proxy"
+geosite = [
+  "ru-blocked",
+]
