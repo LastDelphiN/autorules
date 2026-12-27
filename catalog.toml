@@ -76,6 +76,8 @@ geosite = [
   "regru",
   "rostelecom",
   "ru-available-only-inside",
+  "ru-blocked",
+  "ru-blocked-all",
   "rutracker",
   "rutube",
   "sber",
@@ -129,6 +131,10 @@ geoip = [
 ids = [
   "bypass-blacklist",
   "bypass-blacklist-no-ads",
+  "bypass-ru-blocked",
+  "bypass-ru-blocked-no-ads",
+  "bypass-ru-blocked-all",
+  "bypass-ru-blocked-all-no-ads",
   "freedom-no-ru",
   "freedom-no-ru-no-ads",
 ]
