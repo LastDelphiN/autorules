@@ -129,12 +129,12 @@ geoip = [
 
 [profiles]
 ids = [
-  "bypass-blacklist",
   "bypass-blacklist-no-ads",
-  "bypass-ru-blocked",
-  "bypass-ru-blocked-no-ads",
-  "bypass-ru-blocked-all",
+  "bypass-blacklist",
   "bypass-ru-blocked-all-no-ads",
-  "freedom-no-ru",
+  "bypass-ru-blocked-all",
+  "bypass-ru-blocked-no-ads",
+  "bypass-ru-blocked",
   "freedom-no-ru-no-ads",
+  "freedom-no-ru",
 ]
